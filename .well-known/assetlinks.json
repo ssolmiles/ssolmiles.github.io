@@ -1,1 +1,10 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.ssolmiles.twa",
+    "sha256_cert_fingerprints": [
+      "DA:01:CB:55:91:DA:73:BA:D3:BB:F7:5C:E5:35:14:AC:59:2B:2B:C5:A7:F2:C7:32:AD:AE:50:0F:8B:DD:96:01"
+    ]
+  }
+}]
